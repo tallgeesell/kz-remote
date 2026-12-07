@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kz_widget_desc">前回接続した本体をすぐに起動して接続します</string>
+    <string name="kz_widget_empty">一度本体に接続するとここに表示されます</string>
+    <string name="kz_widget_wake">起動</string>
+    <string name="kz_widget_connect">接続</string>
+    <string name="kz_rec_saved">録画をギャラリー(KZ remote)に保存しました</string>
+    <string name="kz_rec_saved_plain">録画をギャラリー(KZ remote)に保存しました(透かしなし)</string>
+    <string name="kz_rec_failed">録画を保存できませんでした</string>
+</resources>

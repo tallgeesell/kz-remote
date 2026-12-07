@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kz_widget_desc">一键开启并连接上次连接的主机</string>
+    <string name="kz_widget_empty">连接过一次主机后会显示在这里</string>
+    <string name="kz_widget_wake">开机</string>
+    <string name="kz_widget_connect">连接</string>
+    <string name="kz_rec_saved">录像已保存到相册(KZ remote)</string>
+    <string name="kz_rec_saved_plain">录像已保存到相册(KZ remote,无水印)</string>
+    <string name="kz_rec_failed">无法保存录像</string>
+</resources>

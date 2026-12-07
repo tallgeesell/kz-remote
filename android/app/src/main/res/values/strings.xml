@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kz_widget_desc">Turn on and connect to the console you used last</string>
+    <string name="kz_widget_empty">Connect to a console once and it shows up here</string>
+    <string name="kz_widget_wake">Turn on</string>
+    <string name="kz_widget_connect">Connect</string>
+    <string name="kz_rec_saved">Saved the recording to your gallery (KZ remote)</string>
+    <string name="kz_rec_saved_plain">Saved the recording to your gallery (KZ remote, without watermark)</string>
+    <string name="kz_rec_failed">Couldn\'t save the recording</string>
+</resources>

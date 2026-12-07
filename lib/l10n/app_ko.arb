@@ -1,0 +1,335 @@
+{
+  "@@locale": "ko",
+  "cancel": "취소",
+  "ok": "확인",
+  "save": "저장",
+  "close": "닫기",
+  "retry": "다시 시도",
+  "delete": "삭제",
+  "register": "등록",
+  "play": "플레이",
+  "settings": "설정",
+  "gateMaintenanceTitle": "점검 중이에요",
+  "gateMaintenanceBody": "더 나은 서비스를 위해 점검하고 있어요.\n잠시 뒤 다시 시도해 주세요.",
+  "gateUpdateTitle": "새 버전이 나왔어요",
+  "gateUpdateBody": "계속 쓰려면 최신 버전으로 업데이트해 주세요.",
+  "gateUpdateAction": "업데이트하러 가기",
+  "errPsnToken": "PSN 토큰 요청 실패 ({code})",
+  "@errPsnToken": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "errPsnNoToken": "PSN 응답에 토큰이 없습니다",
+  "errPsnAccount": "PSN 계정 정보 요청 실패 ({code})",
+  "@errPsnAccount": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "errPsnNoAccountId": "PSN 응답에 계정 ID가 없습니다",
+  "registNoResponse": "콘솔이 응답하지 않습니다",
+  "registCheckPin": "등록에 실패했습니다. PIN과 PSN 계정을 확인해 주세요",
+  "controllerTest": "컨트롤러 테스트",
+  "psnUnlink": "PSN 계정 연결 해제",
+  "homeWakePsnHint": "인터넷(PSN)으로 연결하는 콘솔은 「연결」을 누르면 켜지면서 연결돼요",
+  "homePsnConsoleNotFound": "PSN 콘솔 목록에서 그 콘솔을 찾지 못했습니다",
+  "homeRegisteredNotFound": "등록한 콘솔을 찾지 못했습니다",
+  "homeAlreadyOn": "콘솔이 이미 켜져 있어요",
+  "homeLanNotFound": "같은 와이파이에서 콘솔을 찾지 못했습니다",
+  "homeWaking": "{name}을(를) 켜는 중이에요",
+  "@homeWaking": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeWakeFailedLan": "콘솔이 켜지지 않았습니다. 같은 와이파이인지 확인해 주세요",
+  "homePsnListFailed": "PSN 콘솔 목록을 불러오지 못했습니다 ({error})",
+  "@homePsnListFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "homeLanSearchFailed": "같은 와이파이의 콘솔을 찾지 못했습니다 ({error})",
+  "@homeLanSearchFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "homePsnExpired": "PSN 로그인이 만료되었습니다. 다시 로그인해 주세요",
+  "connectFailed": "연결하지 못했습니다: {error}",
+  "@connectFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "homeWakeFailedRemote": "콘솔이 켜지지 않았습니다. 콘솔의 리모트 플레이 설정을 확인해 주세요",
+  "homeSectionPsn": "내 PSN 계정의 콘솔 · 어디서나 연결",
+  "homePsnLoading": "PSN에서 콘솔을 불러오는 중입니다.",
+  "homePsnEmpty": "PSN 계정에 연결된 콘솔이 없습니다.",
+  "statusPsnAvailable": "PSN 연결 가능",
+  "statusRemotePlayOff": "리모트 플레이 꺼짐",
+  "homeSectionLan": "같은 와이파이의 콘솔",
+  "homeLanNoPermission": "주변 기기(로컬 네트워크) 권한이 없어 같은 와이파이의 콘솔을 찾을 수 없습니다. 설정 > 애플리케이션 > KZ remote > 권한에서 허용하면 됩니다. 집 밖 연결은 위 PSN 목록으로 됩니다.",
+  "homeLanSearching": "콘솔을 찾는 중입니다. 휴대폰과 콘솔이 같은 와이파이에 있어야 합니다.",
+  "homeLanNotFoundHint": "같은 와이파이에서 콘솔을 찾지 못했습니다. 집 밖이라면 위 PSN 목록에서 연결하면 됩니다.",
+  "statusOn": "켜짐",
+  "statusStandby": "대기 모드",
+  "statusChecking": "확인 중",
+  "homeSectionRegistered": "등록한 콘솔",
+  "statusNotFound": "찾을 수 없음",
+  "accountCardTitle": "PSN 계정 연결",
+  "accountCardBody": "콘솔을 등록하려면 콘솔에 로그인된 PSN 계정이 필요합니다.",
+  "psnLogin": "PSN 로그인",
+  "psnLoginBrowserHint": "브라우저에서 로그인을 마치면 \"redirect\" 페이지가 나옵니다. 거기서 공유 → KZ remote를 누르거나, 주소를 복사해서 돌아오면 됩니다.",
+  "psnLoginPasskey": "패스키로 로그인 (브라우저)",
+  "padTestPrompt": "컨트롤러 버튼을 아무거나 눌러 보세요.",
+  "padTestConnected": "연결된 컨트롤러: {device}",
+  "@padTestConnected": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "padTestSwapped": "A↔B, X↔Y 바꿔서 보내는 중",
+  "padTestStraight": "버튼을 그대로 보내는 중",
+  "padStickLeftL3": "왼쪽 스틱 (L3)",
+  "padStickRightR3": "오른쪽 스틱 (R3)",
+  "padTestRaw": "컨트롤러가 보낸 원래 신호",
+  "padShare": "공유",
+  "padOptions": "옵션",
+  "padTouchpad": "터치패드",
+  "padDpad": "방향키",
+  "padLeftStick": "왼쪽 스틱",
+  "padRightStick": "오른쪽 스틱",
+  "registPinRequired": "PIN 8자리를 입력해 주세요",
+  "registFailed": "등록에 실패했습니다: {error}",
+  "@registFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "registPathPs5": "설정 > 시스템 > 리모트 플레이 > 기기 연결",
+  "registPathPs4": "설정 > 리모트 플레이 연결 설정 > 기기 추가",
+  "registTitle": "콘솔 등록",
+  "registPrompt": "콘솔에서 {path} 로 들어가면 나오는 숫자 8자리를 입력해 주세요.",
+  "@registPrompt": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "streamConnecting": "연결 중",
+  "replaySaving": "방금 30초를 사진첩에 저장하는 중입니다",
+  "replayEmpty": "아직 담긴 장면이 없어요. 조금 뒤에 다시 눌러 주세요",
+  "replayBusy": "앞의 영상을 저장하는 중이에요",
+  "saveDenied": "사진첩 저장 권한이 없어 저장하지 못했습니다",
+  "saveFailed": "저장하지 못했습니다",
+  "recordingSavingOnLeave": "녹화는 사진첩에 저장하는 중입니다",
+  "reconnecting": "연결이 끊겨 다시 연결하는 중 ({attempt}/{max})",
+  "@reconnecting": {
+    "placeholders": {
+      "attempt": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "connectingPsn": "PSN으로 콘솔에 연결 중",
+  "connectingConsole": "콘솔과 연결 중",
+  "consoleNoResponse": "콘솔이 응답하지 않았어요. 콘솔이 켜져 있는지 확인하고 1~2분 뒤 다시 연결해 주세요.",
+  "reconnected": "다시 연결했습니다",
+  "disconnected": "연결이 끊겼습니다 ({reason})",
+  "@disconnected": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "openingVideo": "영상 통로를 여는 중",
+  "loginPinWrong": "로그인 PIN이 틀렸습니다",
+  "loginPin": "로그인 PIN",
+  "screenshotSaved": "스크린샷을 사진첩(KZ remote)에 저장했습니다",
+  "screenshotFailed": "스크린샷을 저장하지 못했습니다",
+  "recordDenied": "사진첩 저장 권한이 없어 녹화할 수 없습니다",
+  "recordStartFailed": "녹화를 시작하지 못했습니다",
+  "recordNothing": "녹화된 화면이 없어 저장하지 않았습니다",
+  "recordSaving": "녹화({time})를 사진첩에 저장하는 중입니다",
+  "@recordSaving": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "recordSavingShort": "녹화를 사진첩에 저장하는 중입니다",
+  "withRecordSaving": "{message} · 녹화는 저장하는 중입니다",
+  "@withRecordSaving": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "quitting": "종료 중",
+  "quitConfirm": "리모트 플레이를 끝낼까요?",
+  "continuePlay": "계속하기",
+  "quit": "끝내기",
+  "padLayoutSaved": "화면 패드 배치를 저장했습니다",
+  "padEditHint": "움직일 버튼을 끌어 보세요",
+  "padSmaller": "작게",
+  "padBigger": "크게",
+  "padOpacity": "투명도",
+  "padReset": "처음대로",
+  "sectionScreen": "화면",
+  "showStats": "연결 상태 표시",
+  "showStatsSub": "핑·초당 프레임·화질·끊김을 구석에 작게",
+  "videoFit": "화면 맞춤",
+  "fitContain": "맞춤",
+  "fitCover": "채우기",
+  "fitFill": "늘리기",
+  "sectionConnection": "연결",
+  "autoReconnect": "끊기면 자동으로 다시 연결",
+  "autoReconnectSub": "와이파이가 잠깐 끊겨도 최대 3번 다시 붙어요",
+  "sectionSave": "저장",
+  "replayBuffer": "방금 30초 저장",
+  "replayBufferSub": "늘 마지막 30초를 담아 두었다가 메뉴의 「방금 30초」로 저장해요",
+  "sectionControls": "조작",
+  "padEdit": "화면 패드 배치 바꾸기",
+  "padEditSub": "버튼 위치·크기·투명도를 내 손에 맞게",
+  "gyroAim": "폰 기울여 조준",
+  "gyroAimSub": "폰을 돌리고 숙이면 오른쪽 스틱이 움직여요",
+  "sensitivity": "감도",
+  "invertY": "위아래 반대로",
+  "turbo": "연사 버튼",
+  "turboSub": "고른 버튼은 누르고 있으면 1초에 10번 눌러져요",
+  "swapAB": "컨트롤러 A↔B, X↔Y 바꾸기",
+  "swapABSub": "스위치·엑스박스 배치 컨트롤러용",
+  "swapOnToast": "컨트롤러 A↔B, X↔Y를 바꿔서 보냅니다",
+  "swapOffToast": "컨트롤러 버튼을 그대로 보냅니다",
+  "cantDisplayTitle": "콘솔의 지금 화면은 리모트 플레이로 볼 수 없어요",
+  "cantDisplayBody": "영상 앱(넷플릭스·유튜브 등)이나 일부 게임 장면은 소니가 막아 둡니다.",
+  "goConsoleHome": "콘솔 홈 화면으로 가기",
+  "recordingClock": "녹화 {time}",
+  "@recordingClock": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hidePad": "패드 숨기기",
+  "showPad": "패드 보이기",
+  "unmute": "소리 켜기",
+  "mute": "소리 끄기",
+  "screenshot": "스크린샷",
+  "stopRecording": "녹화 끝내기",
+  "record": "녹화",
+  "replay30": "방금 30초",
+  "statsChecking": "상태 확인 중",
+  "stats": "핑 {rtt}ms · {fps}fps · {mbps}Mbps · 끊김 {loss}%",
+  "@stats": {
+    "placeholders": {
+      "rtt": {
+        "type": "String"
+      },
+      "fps": {
+        "type": "String"
+      },
+      "mbps": {
+        "type": "String"
+      },
+      "loss": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionGeneral": "일반",
+  "language": "언어",
+  "languageSystem": "시스템 기본",
+  "sectionSupport": "지원",
+  "feedback": "건의·문의",
+  "feedbackSub": "불편한 점이나 바라는 기능을 알려 주세요",
+  "fbCategory": "종류",
+  "fbSuggestion": "건의",
+  "fbQuestion": "문의",
+  "fbBug": "오류 신고",
+  "fbBody": "내용",
+  "fbBodyHint": "자세히 적어 주실수록 빨리 도와드릴 수 있어요",
+  "fbBodyRequired": "내용을 입력해 주세요",
+  "fbContact": "답장 받을 이메일 (선택)",
+  "fbContactInvalid": "이메일 형식을 확인해 주세요",
+  "fbDeviceNote": "앱 버전과 기기 모델이 함께 전송됩니다.",
+  "fbSend": "보내기",
+  "fbSending": "보내는 중…",
+  "fbSent": "보내 주셔서 고맙습니다. 꼼꼼히 읽어 볼게요",
+  "fbFailed": "보내지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요",
+  "sectionInfo": "정보",
+  "version": "버전",
+  "appInfo": "앱 정보",
+  "appInfoSub": "버전, 만든 곳, 오픈소스 라이선스",
+  "changelog": "업데이트 내역",
+  "changelogSub": "버전마다 무엇이 바뀌었는지 볼 수 있어요",
+  "appTagline": "PS5·PS4를 폰에서 플레이하는 리모트 플레이 앱",
+  "developer": "만든 곳",
+  "openSource": "오픈소스 라이선스",
+  "currentVersionTag": "지금 버전",
+  "newBadge": "새 소식",
+  "coachNext": "다음",
+  "coachSkip": "건너뛰기",
+  "coachDone": "시작하기",
+  "coachHomePsnTitle": "PSN 계정 연결",
+  "coachHomePsnBody": "PSN에 로그인하면 콘솔을 등록하고, 집 밖에서도 플레이할 수 있어요.",
+  "coachHomeLanTitle": "같은 와이파이의 콘솔",
+  "coachHomeLanBody": "폰과 콘솔이 같은 와이파이에 있으면 여기에 자동으로 나타나요. 처음 한 번 등록하면 다음부터 바로 플레이해요.",
+  "coachHomePadTitle": "컨트롤러 테스트",
+  "coachHomePadBody": "블루투스 컨트롤러를 연결했다면 버튼이 제대로 눌리는지 여기서 확인해요.",
+  "coachHomeSettingsTitle": "설정",
+  "coachHomeSettingsBody": "언어를 바꾸거나, 사용법을 다시 보거나, 건의·문의를 보낼 수 있어요.",
+  "coachStreamMenuTitle": "메뉴",
+  "coachStreamMenuBody": "위쪽 가운데 손잡이를 누르면 메뉴가 열려요. 패드 숨기기, 녹화, 설정, 끝내기가 여기 있어요.",
+  "coachStreamTouchTitle": "화면 터치 = 터치패드",
+  "coachStreamTouchBody": "화면 패드를 숨기면 화면 아무 곳이나 눌러 터치패드를 누를 수 있어요.",
+  "coachStreamTapTitle": "두 번 탭 = 스크린샷",
+  "coachStreamTapBody": "화면 빈 곳을 빠르게 두 번 누르면 바로 스크린샷을 저장해요.",
+  "coachStreamHoldTitle": "길게 누르기 = 녹화",
+  "coachStreamHoldBody": "화면 빈 곳을 1초 동안 누르고 있으면 녹화가 시작되고, 한 번 더 길게 누르면 끝나요.",
+  "gestureShortcuts": "화면 제스처로 저장",
+  "gestureShortcutsSub": "두 번 탭하면 스크린샷, 길게 누르면 녹화 시작·끝",
+  "guide": "사용법",
+  "guideSub": "연결부터 플레이 중 조작까지",
+  "guideReplay": "처음 안내 다시 보기",
+  "guideReplayDone": "홈과 플레이 화면에서 안내를 다시 보여 드려요",
+  "guideConnectTitle": "콘솔 연결하기",
+  "guideConnectBody": "• 콘솔 설정에서 리모트 플레이를 켜 두세요.\n• 같은 와이파이: 홈 화면에 나타난 콘솔을 눌러 한 번 등록하면 다음부터 바로 플레이해요.\n• 집 밖에서: PSN에 로그인하면 인터넷으로 콘솔에 연결해요.\n• 콘솔이 대기 모드면 앱이 깨워서 연결해요.",
+  "guidePlayTitle": "플레이 중 조작",
+  "guidePlayBody": "• 위쪽 가운데 손잡이: 메뉴 열기\n• 화면 패드를 숨긴 상태에서 화면 누르기: 터치패드\n• 빈 곳 두 번 탭: 스크린샷\n• 빈 곳 1초 길게 누르기: 녹화 시작·끝\n• 화면 스틱 두 번 탭: L3·R3\n• 뒤로 가기: 플레이 끝내기",
+  "guidePadTitle": "화면 패드와 컨트롤러",
+  "guidePadBody": "• 플레이 중 메뉴 → 설정 → 「화면 패드 배치 바꾸기」에서 버튼 위치·크기·투명도를 바꿀 수 있어요.\n• 블루투스 컨트롤러를 연결하면 화면 패드가 자동으로 숨겨져요.\n• 홈 화면 오른쪽 위 컨트롤러 아이콘에서 버튼이 잘 눌리는지 확인할 수 있어요.",
+  "guideExtrasTitle": "편리한 기능",
+  "guideExtrasBody": "• 방금 30초: 메뉴에서 누르면 지난 30초를 영상으로 저장해요.\n• 연결 상태 표시, 화면 맞춤, 자동 재연결, 연사, 기울여 조준은 플레이 중 메뉴 → 설정에서 켜요.\n• 홈 화면 위젯으로 마지막에 쓴 콘솔을 바로 켜고 연결할 수 있어요.",
+  "guideTroubleTitle": "잘 안 될 때",
+  "guideTroubleBody": "• 콘솔이 안 보이면 폰과 콘솔이 같은 와이파이인지 확인하고, 화면을 아래로 당겨 새로 고침하세요.\n• 화면이 가려지면 게임이 리모트 플레이 화면을 막은 거예요. 「콘솔 홈 화면으로 가기」를 누르세요.\n• 자주 끊기면 5GHz 와이파이를 쓰거나 콘솔을 유선으로 연결해 보세요.\n• 그래도 안 되면 설정 → 건의·문의로 알려 주세요.",
+  "privacyPolicy": "개인정보처리방침",
+  "adPrivacy": "광고 개인정보 선택",
+  "adPrivacySub": "광고 맞춤 설정 동의를 바꿀 수 있어요"
+}
