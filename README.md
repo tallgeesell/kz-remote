@@ -19,8 +19,11 @@ KZ remote is an unofficial app and is not affiliated with Sony Interactive Enter
 git clone --recursive <this repo>
 cd third_party/chiaki-ng && git apply ../../patches/chiaki-ng-kzplay.patch && cd ../..   # KZ remote 수정분 / our changes
 flutter pub get
+zsh native/ios/build_xcframework.sh && flutter clean   # iOS만: 원격 플레이 엔진(KzPlayCore.xcframework) 먼저 빌드 / iOS only, build the engine first
 flutter run
 ```
+
+- 필요 도구 / Requirements: Flutter, Xcode, CMake, Ninja (`brew install cmake ninja`), Android NDK(안드로이드 빌드 시 Gradle이 자동으로 엔진을 빌드합니다).
 
 - 운영 설정값(`lib/core/secrets.dart`, Firebase 설정, AdMob ID)은 공개 소스에서 비워져 있습니다.
   비어 있으면 기기 보고·건의 접수·통계가 꺼지고 광고는 구글 테스트 광고로 나옵니다.
