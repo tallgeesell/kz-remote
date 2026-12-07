@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kz_widget_desc">一鍵開啟並連線上次連線的主機</string>
+    <string name="kz_widget_empty">連線過一次主機後會顯示在這裡</string>
+    <string name="kz_widget_wake">開機</string>
+    <string name="kz_widget_connect">連線</string>
+    <string name="kz_rec_saved">錄影已儲存到相簿(KZ remote)</string>
+    <string name="kz_rec_saved_plain">錄影已儲存到相簿(KZ remote,無浮水印)</string>
+    <string name="kz_rec_failed">無法儲存錄影</string>
+</resources>

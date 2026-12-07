@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - kzplay_native (0.1.0):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - kzplay_native (from `.symlinks/plugins/kzplay_native/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  kzplay_native:
+    :path: ".symlinks/plugins/kzplay_native/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  kzplay_native: 10859f9f4e727e9420fdc7d385ea32d9ac56144a
+
+PODFILE CHECKSUM: 53a6aebc29ccee84c41f92f409fc20cd4ca011f1
+
+COCOAPODS: 1.17.0

@@ -1,0 +1,138 @@
+/// 업데이트 내역. 새 버전을 낼 때 맨 위에 한 항목을 더한다(pubspec version 과 같은 번호).
+/// 문구는 사용자가 얻는 것만 쓴다(내부 수정·기술 이야기 X). 언어 키: ko, en, ja, zh, zh_Hant.
+class ChangelogEntry {
+  const ChangelogEntry(this.version, this.date, this.items);
+  final String version;
+  final String date; // yyyy-MM-dd
+  final Map<String, List<String>> items;
+
+  /// [lang] 문구, 없으면 영어 → 한국어.
+  List<String> itemsFor(String lang) => items[lang] ?? items['en'] ?? items['ko'] ?? const [];
+}
+
+const changelog = <ChangelogEntry>[
+  ChangelogEntry('1.1.0', '2026-12-07', {
+    'ko': [
+      '화면 녹화와 「방금 30초」 영상에 게임 소리가 함께 저장돼요',
+      '화면 빈 곳을 두 번 탭하면 스크린샷, 길게 누르면 녹화가 시작·끝나요',
+      '화면 패드를 숨기면 화면 아무 곳이나 눌러 터치패드를 누를 수 있어요',
+      '처음 쓰는 분을 위한 조작 안내와 설정 > 사용법',
+      '스크린샷과 녹화 영상에 KZ remote 로고가 들어가요',
+      '방금 30초 저장: 놓친 장면을 버튼 한 번으로 영상으로 남겨요',
+      '연결 상태(핑·프레임·속도·끊김)를 화면에 띄울 수 있어요',
+      '화면을 맞춤·채우기·늘리기 중에서 고를 수 있어요',
+      '연결이 잠깐 끊겨도 자동으로 다시 이어져요',
+      '화면 패드의 위치·크기·투명도를 직접 바꿀 수 있어요',
+      '버튼을 누르고만 있으면 연타되는 연사 기능',
+      '폰을 기울여 조준하는 기능',
+      '홈 화면 위젯으로 콘솔을 바로 켜고 연결해요',
+      '언어 선택: 한국어·English·日本語·简体中文·繁體中文',
+      '설정에서 건의·문의를 보낼 수 있어요',
+      '앱 정보와 업데이트 내역을 볼 수 있어요',
+    ],
+    'en': [
+      'Screen recordings and "Last 30 seconds" clips now include game audio',
+      'Double-tap an empty spot for a screenshot, press and hold to start or stop recording',
+      'With on-screen controls hidden, tap anywhere to press the touch pad',
+      'Intro tips for first-time users, plus Settings > How to use',
+      'Screenshots and recordings carry the KZ remote logo',
+      '"Last 30 seconds": save the moment you just missed with one tap',
+      'Show connection stats (ping, frame rate, bitrate, packet loss) on screen',
+      'Choose how the picture fits: Fit, Fill or Stretch',
+      'Automatically reconnects after a brief drop',
+      'Move, resize and fade the on-screen controls the way you like',
+      'Turbo: hold a button to repeat it',
+      'Aim by tilting your phone',
+      'Home screen widget to turn on and connect to your console in one tap',
+      'Languages: 한국어, English, 日本語, 简体中文, 繁體中文',
+      'Send suggestions and questions from Settings',
+      'App info and this update history',
+    ],
+    'ja': [
+      '画面録画と「直前30秒」の動画にゲーム音声も保存されるようになりました',
+      '画面の空いている所をダブルタップでスクリーンショット、長押しで録画の開始・終了',
+      '画面パッドを隠すと、画面のどこをタップしてもタッチパッドを押せます',
+      'はじめての方向けの操作ガイドと 設定 > 使い方',
+      'スクリーンショットと録画に KZ remote のロゴが入ります',
+      '「直前30秒」:見逃した場面をワンタップで動画に残せます',
+      '接続状況(Ping・フレームレート・速度・パケットロス)を画面に表示できます',
+      '画面の表示方法を「フィット」「フィル」「引き伸ばし」から選べます',
+      '一時的に切れても自動で再接続します',
+      '画面パッドの位置・大きさ・透明度を自由に調整できます',
+      'ボタンを押し続けるだけで連射できるターボ機能',
+      'スマホを傾けてエイムする機能',
+      'ホーム画面のウィジェットから本体をすぐに起動・接続できます',
+      '言語選択:한국어・English・日本語・简体中文・繁體中文',
+      '設定からご意見・お問い合わせを送れます',
+      'アプリ情報とアップデート履歴を確認できます',
+    ],
+    'zh': [
+      '屏幕录像和「刚才 30 秒」视频现在会同时保存游戏声音',
+      '双击画面空白处截图,长按开始或结束录像',
+      '隐藏屏幕手柄后,点击屏幕任意位置即可按下触摸板',
+      '新手操作引导,以及 设置 > 使用方法',
+      '截图和录像会带有 KZ remote 标志',
+      '「刚才 30 秒」:一键把刚错过的精彩画面存成视频',
+      '可在画面上显示连接状态(延迟、帧率、速率、丢包)',
+      '画面可选择适应、填充或拉伸',
+      '短暂断线后会自动重新连接',
+      '可自由调整屏幕按键的位置、大小和透明度',
+      '连发功能:按住按钮即可连续触发',
+      '倾斜手机即可瞄准',
+      '主屏幕小组件:一键开启并连接主机',
+      '语言选择:한국어、English、日本語、简体中文、繁體中文',
+      '可在设置中发送建议和咨询',
+      '可查看应用信息和更新记录',
+    ],
+    'zh_Hant': [
+      '螢幕錄影和「剛才 30 秒」影片現在會一併儲存遊戲聲音',
+      '在畫面空白處點兩下截圖,長按開始或結束錄影',
+      '隱藏螢幕手把後,點螢幕任何位置即可按下觸控板',
+      '新手操作導覽,以及 設定 > 使用方法',
+      '截圖和錄影會帶有 KZ remote 標誌',
+      '「剛才 30 秒」:一鍵把剛錯過的精彩畫面存成影片',
+      '可在畫面上顯示連線狀態(延遲、影格率、速率、封包遺失)',
+      '畫面可選擇符合、填滿或延展',
+      '短暫斷線後會自動重新連線',
+      '可自由調整螢幕按鍵的位置、大小和透明度',
+      '連發功能:按住按鈕即可連續觸發',
+      '傾斜手機即可瞄準',
+      '主畫面小工具:一鍵開啟並連線主機',
+      '語言選擇:한국어、English、日本語、简体中文、繁體中文',
+      '可在設定中傳送建議和詢問',
+      '可查看應用程式資訊和更新記錄',
+    ],
+  }),
+  ChangelogEntry('1.0.0', '2026-12-05', {
+    'ko': [
+      'PS5·PS4 리모트 플레이 — 같은 와이파이에서도, 밖에서 PSN으로도',
+      '콘솔 등록과 폰에서 콘솔 켜기',
+      '화면 패드와 블루투스 컨트롤러 지원, 컨트롤러 테스트',
+      '스크린샷과 화면 녹화',
+    ],
+    'en': [
+      'PS5 and PS4 Remote Play — on your home Wi-Fi or away over PSN',
+      'Register your console and turn it on from your phone',
+      'On-screen controls, Bluetooth controller support and a controller test',
+      'Screenshots and screen recording',
+    ],
+    'ja': [
+      'PS5・PS4 のリモートプレイ — 同じ Wi-Fi でも外出先から PSN 経由でも',
+      '本体の登録とスマホからの本体起動',
+      '画面パッドと Bluetooth コントローラー対応、コントローラーテスト',
+      'スクリーンショットと画面録画',
+    ],
+    'zh': [
+      'PS5·PS4 遥控游戏——同一 Wi-Fi 下或在外通过 PSN 均可',
+      '注册主机并用手机开启主机',
+      '屏幕按键与蓝牙手柄支持、手柄测试',
+      '截图与屏幕录像',
+    ],
+    'zh_Hant': [
+      'PS5·PS4 遙控遊戲——同一 Wi-Fi 下或在外透過 PSN 皆可',
+      '註冊主機並用手機開啟主機',
+      '螢幕按鍵與藍牙控制器支援、控制器測試',
+      '截圖與螢幕錄影',
+    ],
+  }),
+];
